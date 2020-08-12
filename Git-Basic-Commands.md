@@ -15,11 +15,11 @@
 
 **Step 2 - Create new branch from remote branch**
 
-git checkout -b `new branch name` upstream/`remote branch name`
+1. git checkout -b `new branch name` upstream/`remote branch name`
 
 **Step 3 - Push the local branch to fork**
 
-git push -u origin `new branch name`
+1. git push -u origin `new branch name`
 
 ***
 
