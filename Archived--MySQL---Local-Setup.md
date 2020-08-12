@@ -1,6 +1,6 @@
 1. **Create `data` folder**
 
-> Archived Setup don't have the `data` folder it should be create under MySQL setup base directory. 
+> Archived Setup don't have the `data` folder, it should be create under MySQL setup base directory. 
 
 2. **Set MySQL Directory and Data Directory through command line**
 
