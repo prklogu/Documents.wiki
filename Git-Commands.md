@@ -1,11 +1,4 @@
- # **Basic Commands**
 
-1. **Git Clone** - git clone `url`
-2. **Git Commit** - git commit -m `commit message`
-3. **Git Push** - git push -origin
-
-
-***
  # **Steps to create new branch from remote branch**
 
 **Step 1 - Add remote url to git console and fetch the branches**
