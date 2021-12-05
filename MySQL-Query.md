@@ -1,5 +1,5 @@
-Show Database -> SHOW DATABASES;
+Show Databases -> SHOW DATABASES;
 
 Show tables-> SHOW TABLES;
 
-Description of the tabe -> desc `table name`; 
+Description of the table -> desc `table name`; 
