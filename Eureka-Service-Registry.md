@@ -1,0 +1,1 @@
+https://springframework.guru/eureka-service-registry/
