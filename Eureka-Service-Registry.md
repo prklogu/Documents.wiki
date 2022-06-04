@@ -1,8 +1,8 @@
 https://springframework.guru/eureka-service-registry/
 
-## Eureka Server:
+# Eureka Server:
 
-# Dependency:
+## Dependency:
 - org.springboot.boot
 
 spring-boot-starter-web
@@ -11,12 +11,12 @@ spring-boot-starter-web
 
 spring-cloud-starter-netflix-eureka-server
 
-# Annotation:
+## Annotation:
 @EnableEurekaServer
 
 @SpringBootApplication
 
-# application.properties
+## application.properties
 server.port=8761
 
 eureka.client.register-with-eruka=false
