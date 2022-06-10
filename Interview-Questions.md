@@ -27,5 +27,6 @@ Mphasis:
 - eureka
 - fallback mechanism used in micro services 
 - IOC container
+- Can microservices work both synchronization and asynchronized ?
  
 
