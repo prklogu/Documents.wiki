@@ -29,4 +29,5 @@ Mphasis:
 - IOC container
 - Can microservices work both synchronized and asynchronized ?
 - JPA vs Data model object
+- We are inserting huge data at a time in to database and getting performance issue, how can we improve the performance? - By using spring batch pagination concept
 
