@@ -27,6 +27,6 @@ Mphasis:
 - eureka
 - fallback mechanism used in micro services 
 - IOC container
-- Can microservices work both synchronization and asynchronized ?
- 
+- Can microservices work both synchronized and asynchronized ?
+- JPA vs Data model object
 
