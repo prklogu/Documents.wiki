@@ -17,6 +17,7 @@ Mphasis:
 - Scopes in spring
 - actuator 
 - Spring principles
+- applicationcontext vs beanfactory
 - diamond problem
 - map vs fatmap
 - use of stream API
