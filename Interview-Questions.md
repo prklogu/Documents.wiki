@@ -6,3 +6,26 @@ Virtusa:
 - singleton and immutable 
 - implementation of authentication and authorized of  JPA and Hibernate
 - Write the program to print the common value from the two integer array
+
+Mphasis:
+
+- design patten implemented in your project other then singleton
+- trigger in database
+- functional vs procedural programming
+- cuncurrentHashMap and internal working
+- Exception Hierarchy
+- Scopes in spring
+- actuator 
+- Spring principles
+- diamond problem
+- map vs fatmap
+- use of stream API
+- parallel vs sequential stream 
+- What are all the annotation used in JPA
+- POST vs PUT vs PATCH
+- Spring REST API end to end flow with real time example
+- eureka
+- fallback mechanism used in micro services 
+- IOC container
+ 
+
