@@ -33,4 +33,5 @@ Mphasis:
 - We are inserting huge data at a time in to database and getting performance issue, how can we improve the performance? - By using spring batch pagination concept
 - How many ways to create the object in java?
 - bean life cycle
+- difference bw equals and hashMap
 
