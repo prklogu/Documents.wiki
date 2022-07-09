@@ -36,6 +36,16 @@ Mphasis:
 - difference b/w equals and hashMap
 - Use of @configuration annotation
 
+##
+
+- Why stream is lazy?
+- How to convert Array to Stream
+- Print the list of strings first character match with "A"
+- What design patten used in your project
+- Diff b/w Factory patten and Abstract Factory patten
+- How to handle microservices distribution
+- How to configure synchronized message service
+
 
 TCS:
 
@@ -52,4 +62,14 @@ TCS:
 - how mappings works in hibernate
 - working of @autowire annotation
 - what spring security used in your project
+
+Capgemini:
+
+Java8 features
+What is stream in java
+hashmap vs hashtable
+Challenges faced in microservices
+Experience with micro services
+Functional interface in java8
+
 
