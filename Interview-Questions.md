@@ -65,11 +65,11 @@ TCS:
 
 Capgemini:
 
-Java8 features
-What is stream in java
-hashmap vs hashtable
-Challenges faced in microservices
-Experience with micro services
-Functional interface in java8
+- Java8 features
+- What is stream in java
+- hashmap vs hashtable
+- Challenges faced in microservices
+- Experience with micro services
+- Functional interface in java8
 
 
