@@ -36,3 +36,20 @@ Mphasis:
 - difference b/w equals and hashMap
 - Use of @configuration annotation
 
+
+TCS:
+
+What are all the annotation used in the JPA
+Hibernate catching
+What is default role in spring security
+What are all the spring scopes available?
+how to write the post call
+how to create restcontroller
+Spring boot features
+difference b/w request and session
+how to configure RabbitMQ
+how RabbitMQ works
+how mappings works in hibernate
+working of @autowire annotation
+what spring security used in your project
+
