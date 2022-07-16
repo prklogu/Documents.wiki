@@ -36,6 +36,15 @@ Mphasis:
 - difference b/w equals and hashMap
 - Use of @configuration annotation
 
+
+- volatile 
+- parallel and sequential steam
+- solid principals
+- IOC container
+- one to many relation ship in hibernate 
+
+
+
 ##
 
 - Why stream is lazy?
