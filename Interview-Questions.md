@@ -84,17 +84,17 @@ Capgemini:
 
 City:
 
-Spring boot transaction mgmt.
-Which collection will be use for multithreaded 
-how can we handle two database using Hibernate/JPA
-RabbitMQ file processing size
-have you used serialization? and with out that we can process the files in to network?
-what is eureka
-string equals and ==
-subString() internal working
-explain how to mapping one to many relationship in JAP
+- Spring boot transaction mgmt.
+- Which collection will be use for multithreaded 
+- how can we handle two database using Hibernate/JPA
+- RabbitMQ file processing size
+- have you used serialization? and with out that we can process the files in to network?
+- what is eureka
+- string equals and ==
+- subString() internal working
+- explain how to mapping one to many relationship in JAP
 
-solid principles
+- solid principles
 
 
 
