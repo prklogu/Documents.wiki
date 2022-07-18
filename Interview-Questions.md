@@ -94,6 +94,8 @@ string equals and ==
 subString() internal working
 explain how to mapping one to many relationship in JAP
 
+solid principles
+
 
 
 
