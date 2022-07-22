@@ -96,6 +96,16 @@ City:
 
 - solid principles
 
+Wipro:
+
+- We have list of integer and How to find second largest number by (using Big-O of n)
+- how can we print unique strings in the string of values 
+- We have a service already build and want to deploy different server, how do you change the port number?
+- We have a service which is called by many services and want to get Product object and only one service need to shorting order result, how will - - -implement the code
+- We have bulk of data needs to retrieved from database and how will you pass the value to the UI
+- We have Employee object which has name and salary, add logic to get filter salary and collect the names. How will you do it?
+  and short the the object based on salary and name
+
 
 
 
