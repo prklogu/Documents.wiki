@@ -16,6 +16,22 @@ Mphasis:
 - Exception Hierarchy
 - Scopes in spring
 - actuator 
+
+IBM
+
+- How to validate JWT at client side
+- how spring boot works internally
+- Are you using devops?
+- why string is immutable
+- what design pattern used?
+- how transaction management handled
+- how rollback will works
+- microservice design pattern
+- how to improve the performance in the business layer
+- which collection will you use to retrieve the data fast
+- internal working of set and hash table
+- any improvement in java8 for HashMap
+
 - Spring principles
 - applicationcontext vs beanfactory
 - diamond problem
