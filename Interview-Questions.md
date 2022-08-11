@@ -122,6 +122,24 @@ Wipro:
 - We have Employee object which has name and salary, add logic to get filter salary and collect the names. How will you do it?
   and short the the object based on salary and name
 
+DCI
+
+- volatile keyword in java
+- HashMap internal working (diff bw java8 and before versions)
+- Heap Memory segments
+- execute vs submit in Thread
+- Entity transactions
+- get vs load in JPA
+- Diff b/w POST,PUT,PATCH
+- How to make immutable class
+- ClassNotFound vs ClassDeff error
+- ConcurrentHashMap vs synchronizedHashMap
+- Purpose of default method
+- How to configure two different databases in spring boot
+- How to make one bean as default bean
+- ControllerAdvice vs ControllerAdvice
+- Diff b/w inner and outer join
+
 
 
 
