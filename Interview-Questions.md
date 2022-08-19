@@ -122,7 +122,7 @@ Wipro:
 - We have Employee object which has name and salary, add logic to get filter salary and collect the names. How will you do it?
   and short the the object based on salary and name
 
-DCI
+DXC - Luxoft
 
 - volatile keyword in java
 - HashMap internal working (diff bw java8 and before versions)
