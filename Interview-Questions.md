@@ -17,6 +17,29 @@ Mphasis:
 - Scopes in spring
 - actuator 
 
+
+UST Global:
+
+
+- HashMap collusion
+- HashMap internal working
+- is there any relationship b/w HashSet and HashMap
+- what are all the memory's in java
+- can we override static variable
+- diamond problem
+- why needed generic
+- Generic will remain after compilation
+- request mapping vs get mapping
+- RestController vs controller
+- agile stages and who all involved it
+- default fetch type in hibernate
+- map vs flat map
+- lambda expression
+- date api difficulties compete to before java8
+- serialization and scenario
+- vector vs array list
+- what collection will you use multithreaded env
+
 IBM
 
 - How to validate JWT at client side
